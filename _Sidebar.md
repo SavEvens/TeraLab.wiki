@@ -1,5 +1,6 @@
 # TeraLab Wiki
 [[Home]]
+
 [[Installing Teralab]]
 
 # Changelogs
